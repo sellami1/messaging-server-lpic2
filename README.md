@@ -13,7 +13,7 @@ Compact reference for the LPIC mail server lab using Postfix and Dovecot.
 
 ### 1. Thunderbird demo video
 
-<video controls src="demo/thunderbird_full_demo.mp4"></video>
+[![Watch the video](https://drive.google.com/file/d/16qLXH81ZklGPUhe0MGSmPaai-qPjQSIw/view?usp=sharing)](https://drive.google.com/file/d/16qLXH81ZklGPUhe0MGSmPaai-qPjQSIw/view?usp=sharing)
 
 ### 2. POP3 Telnet test
 
